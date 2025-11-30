@@ -1,16 +1,110 @@
-# React + Vite
+Proyecto Final React – CoderHouse
+Venta de Vehículos – Tienda Online
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es la entrega final del curso de React JS (CoderHouse), desarrollado por Lucas Mauro.
+La aplicación es una tienda online de vehículos, con navegación por categorías, detalle de productos, carrito de compras persistente y deploy productivo en Vercel.
 
-Currently, two official plugins are available:
+Demo Online
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Sitio publicado:
+https://entrega-final-react-eight.vercel.app
 
-## React Compiler
+Repositorio GitHub:
+https://github.com/EleMauro/entrega-final-react
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Características principales
 
-## Expanding the ESLint configuration
+Listado de vehículos con imágenes reales.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Filtro por categorías (Autos, Pickups, Usados, 0km).
+
+Página de detalle individual de cada producto.
+
+Carrito de compras funcional.
+
+Persistencia de datos mediante localStorage.
+
+Navegación mediante React Router DOM.
+
+Componentes reutilizables.
+
+Deploy productivo en Vercel.
+
+Tecnologías utilizadas
+
+React
+
+Vite
+
+React Router DOM
+
+JavaScript ES6+
+
+CSS
+
+localStorage
+
+Vercel
+
+Git / GitHub
+
+/src
+  /assets
+  /components
+  /context
+  /pages
+  App.jsx
+  main.jsx
+
+/public
+  imágenes y archivos estáticos
+
+vite.config.js
+package.json
+README.md
+
+1. Clonar el repositorio
+git clone https://github.com/EleMauro/entrega-final-react.git
+
+2. Instalar dependencias
+npm install
+
+3. Ejecutar el entorno de desarrollo
+npm run dev
+
+4. Build para producción
+npm run build
+
+Los archivos finales se generan en:
+
+/dist
+
+Funcionalidades del carrito
+
+Agregar productos desde la card o desde la página de detalle.
+
+Eliminar productos individualmente.
+
+Vaciar carrito.
+
+Sumar cantidades repetidas.
+
+Cálculo automático del total general.
+
+Persistencia completa en localStorage.
+
+Rutas principales
+/                  → Home
+/category/:categoryId   → Página filtrada por categoría
+/item/:id               → Detalle de vehículo
+/cart                   → Carrito de compras
+
+
+Autor
+
+Lucas Mauro
+Proyecto desarrollado como entrega final del curso React JS – CoderHouse.
+
+Licencia
+
+Uso educativo.
